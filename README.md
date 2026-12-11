@@ -2,13 +2,20 @@
 
 Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade estas opciones en tu configuración de usuario:
 
+COLOCAMOS NUEVO CODE
+
 ### 1. Abrir el archivo de configuración
+
+COLOCAMOS NUEVA CONFIGURACION
+
 - Presiona `Ctrl + Shift + P` (o `F1`).
 - Escribe **Preferences: Open User Settings (JSON)**.
 - Se abrirá el archivo `settings.json`.
 
 ### 2. Pegar esta configuración antes del último "}" . Asegúrate de añadir una "," al final de la última línea que esté inicialmente escrita.
 ```jsonc
+
+COLOCAMOS NUEVO EDITOR
 
   ,
   "editor.suggestOnTriggerCharacters": false,
