@@ -31,4 +31,10 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
   "editor.formatOnType": false
 
+HOLA SOY MANUEL JESUS Y GUUILLERMO
+ESTO ES PARA SUBIR NOTA EN GITHUB
+1ºDAM ENDES
+ESTE CAMBIO FUE PROPUESTO POR NIXERAFK
+ULTIMA LINEA DE CODIGO
+
 
